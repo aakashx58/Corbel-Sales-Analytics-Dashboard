@@ -2,6 +2,8 @@
 
 An interactive omnichannel sales analytics dashboard built with **Next.js 15 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **Motion**, and **Lucide React** for tracking online and in-store retail operations.
 
+<img width="1919" height="890" alt="image" src="https://github.com/user-attachments/assets/1b009cfa-6408-433f-be6d-2ef175b11971" />
+
 ## Features
 
 - **Sales Dashboard (`/`)**
