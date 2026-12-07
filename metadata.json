@@ -1,0 +1,6 @@
+{
+  "name": "Corbel — Sales Analytics Dashboard",
+  "description": "Sales analytics dashboard for online and in-store retail operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
